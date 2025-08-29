@@ -1,0 +1,71 @@
+/* General body styles */
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  background-color: #f5f5f5;
+}
+
+/* Header */
+.site-header {
+  background-color: #4CAF50;
+  color: white;
+  text-align: center;
+  padding: 20px; /* inside space (padding) */
+  margin-bottom: 20px; /* outside space (margin) */
+  border: 3px solid #2e7d32; /* border */
+}
+
+/* Navigation */
+.site-nav ul {
+  list-style: none;
+  padding: 0;
+  text-align: center;
+  background-color: #333;
+  margin: 0;
+}
+
+.site-nav li {
+  display: inline-block;
+  margin: 0 15px;
+}
+
+.site-nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Sections */
+.box-section {
+  background-color: white;
+  margin: 20px auto; /* outside space */
+  padding: 20px; /* inside space */
+  border: 2px solid #ccc; /* border */
+  width: 80%;
+  box-sizing: border-box; /* include padding & border in width */
+}
+
+/* Buttons */
+.btn {
+  background-color: #4CAF50;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: #45a049;
+}
+
+/* Footer */
+.site-footer {
+  text-align: center;
+  background-color: #333;
+  color: white;
+  padding: 10px;
+  margin-top: 20px;
+}
+
